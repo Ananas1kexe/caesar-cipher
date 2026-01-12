@@ -1,0 +1,15 @@
+[project]
+name = "caesar-cipher"
+version = "0.1.0"
+description = "Simple Caesar cipher"
+authors = [{name="ananas1k"}]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project.urls]
+Author = "https://github.com/ananas1kexe"
+Homepage = "https://github.com/ananas1kexe/caesar-cipher"
+Repository = "https://github.com/ananas1kexe/caesar-cipher"
+Issues = "https://github.com/ananas1kexe/caesar-cipher/issues"
